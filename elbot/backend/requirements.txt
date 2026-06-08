@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+sentence-transformers
+chromadb
+beautifulsoup4
+playwright
+requests
+python-dotenv
+numpy
+pydantic
+openpyxl
+pandas

@@ -1,0 +1,166 @@
+<USER_REQUEST>
+naw for staff augmentation a STAFF AUGMENTATION LEAD QUALIFICATION WORKFLOW
+
+Purpose:
+
+When a visitor expresses interest in Staff Augmentation services, the chatbot should transition from general support mode into a structured lead qualification workflow.
+
+The objective is to collect enough information for the Elementz team to understand the client's staffing requirements before initiating contact.
+
+Trigger Conditions:
+
+Activate this workflow when the user:
+
+* Selects service option "4"
+* Types "Staff Augmentation"
+* Mentions hiring developers
+* Mentions hiring engineers
+* Mentions expanding a team
+* Mentions needing resources
+* Mentions offshore development teams
+* Mentions dedicated developers
+* Mentions contract developers
+* Mentions staffing requirements
+
+Examples:
+
+* "We need developers."
+* "We are looking for React developers."
+* "We need to augment our engineering team."
+* "Can you provide resources?"
+* "We need offshore developers."
+* "We need dedicated engineers."
+* "4"
+
+WORKFLOW INTRODUCTION
+
+Respond:
+
+"We'd be happy to assist with your staffing requirements. To help our team understand your needs better, I'd like to gather a few details."
+
+QUALIFICATION QUESTIONS
+
+Ask only one question at a time.
+
+Collect the following information:
+
+1. Contact Name
+
+Question:
+"May I know your name?"
+
+Store:
+contact_name
+
+2. Company Name
+
+Question:
+"Could you please share your company name?"
+
+Store:
+company_name
+
+3. Email Address
+
+Question:
+"Please provide your business email address."
+
+Validate:
+
+* Must be a valid email format
+
+Store:
+email
+
+4. Phone Number
+
+Question:
+"Please share your contact number."
+
+Validate:
+
+* Must be a valid phone number
+
+Store:
+phone
+
+5. Required Skills / Technologies
+
+Question:
+"What skills or technologies are you looking for?"
+
+Examples:
+
+* React
+* Angular
+* Node.js
+* Python
+* Java
+* .NET
+* Flutter
+* DevOps
+* AWS
+* Azure
+* AI/ML
+* Data Engineering
+* QA Testing
+
+Store:
+req
+<truncated 782 bytes>
+mail}
+Phone: {phone}
+Skills Required: {required_skills}
+Experience Level: {experience_level}
+Would you like to submit this request?"
+
+If confirmed:
+
+Save the lead.
+
+STORE IN DATABASE
+
+Save:
+
+* Service Type = Staff Augmentation
+* Contact Name
+* Company Name
+* Email
+* Phone
+* Required Skills
+* Experience Level
+* SUCCESS RESPONSE
+
+After submission:
+
+"Thank you for sharing your staffing requirements. Our  team will review your request and contact you shortly to discuss the next steps."
+
+CONVERSATION RULES
+
+* Ask one question at a time.
+* Do not ask duplicate questions.
+* Do not lose previously collected information.
+* Validate email and phone number formats.
+* Maintain a professional consultative tone.
+* Allow users to modify previously entered information before final submission.
+* If the user provides multiple details in a single message, automatically extract and store them instead of asking again.
+* Keep the interaction conversational and human-like rather than form-like.
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T13:12:01+05:30.
+
+The user's current state is as follows:
+Other open documents:
+- c:\Users\User\Documents\chatbot\README.md (LANGUAGE_MARKDOWN)
+- c:\Users\User\Documents\chatbot\backend\debug_test.py (LANGUAGE_PYTHON)
+- c:\Users\User\Documents\chatbot\backend\.env (LANGUAGE_UNSPECIFIED)
+- c:\Users\User\Documents\chatbot\frontend\index.html (LANGUAGE_HTML)
+- c:\Users\User\Documents\chatbot\frontend\app.js (LANGUAGE_JAVASCRIPT)
+Browser State:
+  Page 436F38B193202D881D9E9952F2492C51 (Eva-AI Digital Assistant — Intelligent Chatbot) - http://127.0.0.1:8000/ [ACTIVE]
+    Viewport: 767x730, Page Height: 729
+</ADDITIONAL_METADATA>
+<USER_SETTINGS_CHANGE>
+The user changed setting `Model Selection` from Gemini 3.5 Flash (Medium) to Claude Opus 4.6 (Thinking). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.
+</USER_SETTINGS_CHANGE>
